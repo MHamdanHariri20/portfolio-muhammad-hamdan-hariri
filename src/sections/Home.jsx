@@ -3,7 +3,7 @@ import ButtonCrosshair from "../components/ButtonCrosshair";
 import ButtonSlash from "../components/ButtonSlash";
 import TextType from "../components/TextType";
 import SplitText from "../components/SplitText";
-import CV from "../assets/CV_Muhammad Hamdan Hariri.pdf"
+import CV from "../assets/CV_Muhammad Hamdan Hariri_FS.pdf"
 
 import IconDocument from "../assets/Document.png";
 import ElementSquareList from "../assets/Group 236 (1).png";

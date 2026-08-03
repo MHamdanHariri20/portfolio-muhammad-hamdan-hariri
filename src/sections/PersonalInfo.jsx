@@ -124,7 +124,7 @@ export default function PersonalInfo() {
                   <div className="text-white text-center orbitron-font mt-[-10px]">
                     <CountUp
                       from={0}
-                      to={21}
+                      to={23}
                       separator=","
                       direction="up"
                       duration={1}
